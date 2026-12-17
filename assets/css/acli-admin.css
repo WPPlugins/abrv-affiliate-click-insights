@@ -1,0 +1,46 @@
+.acli-wrap { max-width: 1200px; }
+.acli-toolbar { display: flex; gap: 8px; align-items: center; margin: 12px 0; flex-wrap: wrap; }
+.acli-range { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.acli-filters { margin: 12px 0; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.acli-chip { background: #f0f6fc; border: 1px solid #c3d4e6; border-radius: 12px; padding: 2px 10px; text-decoration: none; }
+.acli-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+.acli-tile, .acli-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 16px; }
+.acli-card { margin-bottom: 16px; }
+.acli-card h2 { margin: 0 0 12px; font-size: 14px; }
+.acli-card-flush { padding: 0; overflow-x: auto; }
+.acli-card-flush .acli-table { border: 0; }
+.acli-tile-label { display: block; color: #50575e; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.acli-tile-value { display: block; font-size: 28px; font-weight: 600; line-height: 1.3; margin-top: 4px; }
+.acli-tile-text { font-size: 18px; }
+.acli-tile-delta { font-size: 12px; font-weight: 600; }
+.acli-tile-delta.is-up { color: #007017; }
+.acli-tile-delta.is-down { color: #b32d2e; }
+.acli-chart svg { width: 100%; height: 180px; display: block; }
+.acli-bar { fill: #2271b1; }
+.acli-bar:hover { fill: #135e96; }
+.acli-axis { stroke: #c3c4c7; stroke-width: 1; }
+.acli-chart-axis { display: flex; justify-content: space-between; color: #646970; font-size: 12px; }
+.acli-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.acli-grid .acli-card { margin: 0; }
+.acli-mini { width: 100%; border-collapse: collapse; }
+.acli-mini td { padding: 6px 0; border-bottom: 1px solid #f0f0f1; position: relative; vertical-align: top; }
+.acli-mini td a { position: relative; z-index: 1; }
+.acli-mini .acli-share { position: absolute; left: 0; bottom: 0; height: 2px; background: #72aee6; }
+.acli-mini .num, .acli-table .col-clicks, .acli-table .col-earnings, .acli-table .col-epc { text-align: right; white-space: nowrap; width: 80px; }
+.acli-more { margin: 10px 0 0; }
+.acli-bar-cell { display: inline-block; width: 80px; height: 8px; background: #f0f0f1; border-radius: 4px; vertical-align: middle; overflow: hidden; }
+.acli-bar-cell span { display: block; height: 100%; background: #72aee6; }
+.acli-table .col-share { width: 160px; white-space: nowrap; }
+.acli-ext { text-decoration: none; color: #646970; }
+.acli-empty { background: #fff; border: 1px dashed #c3c4c7; border-radius: 6px; padding: 32px; text-align: center; margin: 16px 0; }
+.acli-pro-note { margin-top: 24px; padding: 12px 16px; background: #f6f7f7; border-left: 4px solid #72aee6; }
+.acli-programs { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; margin: 12px 0 24px; }
+.acli-program { display: block; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 10px 12px; cursor: pointer; }
+.acli-program input { margin-right: 6px; }
+.acli-hosts { display: block; color: #646970; font-size: 12px; margin: 4px 0 0 24px; }
+.acli-widget-total { font-size: 14px; }
+.acli-widget-total strong { font-size: 22px; }
+.acli-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; background: #f0f0f1; }
+.acli-badge.is-bad { background: #fcf0f1; color: #8a2424; }
+.acli-badge.is-warn { background: #fcf9e8; color: #7a5b00; }
+.acli-badge.is-ok { background: #edfaef; color: #00450c; }
